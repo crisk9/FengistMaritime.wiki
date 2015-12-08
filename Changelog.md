@@ -1,10 +1,12 @@
 The following changes have been made to this distribution of Fengist's Maritime Pack:
 
-*Clipper structural hull removed
++Clipper structural hull removed
 
-*Clipper bow retextured
-*Clipper deck adapter retextured
-*Clipper Focsle retextured
++Clipper bow retextured
+
++Clipper deck adapter retextured
+
++Clipper Focsle retextured
 *Clipper helo retextured
 *Clipper hull (with LF) retextured
 *Clipper stern retextured
